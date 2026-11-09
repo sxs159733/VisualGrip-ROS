@@ -1,0 +1,34 @@
+{
+  "release_date": "2026-11-01",
+  "target": "Ubuntu 24.04 desktop x86_64",
+  "application_source": "current repaired integrated_grasp",
+  "checks": {
+    "ros_environment_restored_at_new_path_from_lock": true,
+    "restore_used_existing_package_cache": true,
+    "fresh_wine_prefix_initialized_without_original_user_data": true,
+    "open_cjk_font_installed_and_ui_loaded": true,
+    "native_camera_helper_uses_origin_relative_sdk_path": true,
+    "python_tests_passed": 13,
+    "dual_arm_tf_and_base_70mm": true,
+    "both_gripper_animations_and_mimic_tf": true,
+    "virtual_grasp_animation": true,
+    "wine_virtual_robot_api": true,
+    "both_arm_control_buttons": true,
+    "rviz_graphics_and_mesh_loading_10s": true,
+    "real_mode_disabled_in_release": true
+  },
+  "limits": {
+    "fresh_machine_internet_download_not_exercised": true,
+    "camera_connection_or_capture_tested": false,
+    "robot_motion_servo_or_io_tested": false,
+    "workcell_calibration_verified": false,
+    "ros_environment_and_wine_user_prefix_shipped": false
+  },
+  "excluded": [
+    "host Wine user data and registry",
+    "captured images and point clouds",
+    "runtime logs, sockets and locks",
+    "Windows private fonts",
+    "installed .pixi environment and package cache"
+  ]
+}

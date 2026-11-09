@@ -1,0 +1,17 @@
+{
+  "joint_states_and_both_tf_chains": 1,
+  "mimic_finger_tf": 1,
+  "right_gripper_animated_mimic": true,
+  "left_gripper_animated_mimic": true,
+  "right_base_70mm_below_link1": true,
+  "left_base_70mm_below_link1": true,
+  "cloud_transform_and_units": true,
+  "cloud_world_frame": true,
+  "rgb_image": true,
+  "default_virtual": true,
+  "rviz_virtual_grasp_animation": true,
+  "wine_virtual_robot_api": true,
+  "wine_output": "VIRTUAL_API_PASS: invalid robot IPs; virtual pose, servo, gripper, Cartesian move, J1-J6 jog, stop, real-mode gate\n",
+  "both_arm_controls_visible": true,
+  "ui_output": "UI_CONTROLS_PASS: both arms retain all buttons; virtual gripper follows selection; panels do not overlap\n"
+}

@@ -1,0 +1,40 @@
+# 完整部署包中的第三方工具链（约 1.5 GB，不纳入版本控制）
+.tools/
+.pixi/
+
+# 预编译程序、厂商二进制与编译产物
+*.dll
+*.exe
+*.lib
+*.so
+*.bin
+*.zip
+*.pcd
+visualgrip/build/
+integrated_grasp/app/*.dll
+integrated_grasp/app/*.exe
+integrated_grasp/tests/*.exe
+integrated_grasp/source/vendor/doosan/*.dll
+integrated_grasp/source/vendor/doosan/*.lib
+
+# CAD 网格（二进制 STL，约 9 MB）
+integrated_grasp/model/meshes/
+
+# 运行时与本地产物
+outputs/
+integrated_grasp/runtime/
+integrated_grasp/logs/
+__pycache__/
+*.py[cod]
+*.log
+*.bak
+*.report.json
+
+# 针对完整发布包的校验值，源码仓不适用
+SHA256SUMS
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
