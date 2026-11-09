@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+project_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+export PIXI_CACHE_DIR="$project_dir/.tools/pixi-cache"
+export ROS_LOG_DIR="$project_dir/outputs/ros_logs"
+mkdir -p "$ROS_LOG_DIR"
+cd "$project_dir"
+exec "$project_dir/.tools/pixi" run "$@"
