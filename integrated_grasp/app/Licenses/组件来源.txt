@@ -1,0 +1,9 @@
+﻿第三方组件来源
+DRFLWin64 / Poco：本项目 vendor/doosan 随附版本，DRFL 库版本 GL010117。
+Doosan 官方版权参考：https://github.com/DoosanRobotics/API-DRFL/blob/main/LICENSE
+MechEyeApi：Mech-Eye SDK 2.6.0 Windows x64 的 API/dll/MechEyeApi.dll。
+Mech-Eye 第三方许可：MechEye_ThirdParty 子目录，原样保留本机 SDK 的 Licenses 内容。
+SDK 官方下载及使用条款：https://downloads.mech-mind.com/?tab=tab-sdk
+VC14 CRT / OpenMP：Visual Studio 的 x64 Redist 目录；VC100：Mech-Eye SDK 随附运行库。
+Microsoft 部署说明：https://learn.microsoft.com/en-us/cpp/windows/deployment-in-visual-cpp
+第三方组件版权归各自权利人；这些说明不授予超出原组件条款的权利。
