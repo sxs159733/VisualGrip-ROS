@@ -1,0 +1,139 @@
+Panels:
+- Class: rviz_common/Displays
+  Help Height: 70
+  Name: Displays
+  Property Tree Widget:
+    Expanded: null
+    Splitter Ratio: 0.5
+  Tree Height: 310
+- Class: rviz_common/Views
+  Name: Views
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Alpha: 0.5
+    Cell Size: 1
+    Class: rviz_default_plugins/Grid
+    Color: 160; 160; 164
+    Enabled: true
+    Line Style:
+      Line Width: 0.029999999329447746
+      Value: Lines
+    Name: Grid
+    Normal Cell Count: 0
+    Offset:
+      X: 0
+      Y: 0
+      Z: 0
+    Plane: XY
+    Plane Cell Count: 10
+    Reference Frame: <Fixed Frame>
+    Value: true
+  - Alpha: 1
+    Class: rviz_default_plugins/RobotModel
+    Collision Enabled: false
+    Description File: ''
+    Description Source: Topic
+    Description Topic:
+      Depth: 5
+      Durability Policy: Transient Local
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /cad_arm/robot_description
+    Enabled: true
+    Links:
+      All Links Enabled: true
+      Expand Tree: false
+    Mass Properties:
+      Inertia: false
+      Mass: false
+    Name: Dual CAD M1013 + two grippers
+    TF Prefix: cad_arm
+    Update Interval: 0
+    Value: true
+    Visual Enabled: true
+  - Class: rviz_default_plugins/PointCloud2
+    Name: Mech-Eye registered cloud
+    Enabled: true
+    Topic:
+      Value: /visualgrip/points
+      Depth: 1
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+    Style: Points
+    Size (Pixels): 2
+    Position Transformer: XYZ
+    Color Transformer: AxisColor
+    Axis: Z
+    Value: true
+  - Class: rviz_default_plugins/Image
+    Name: Mech-Eye RGB
+    Enabled: true
+    Topic:
+      Value: /visualgrip/image
+      Depth: 1
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+    Value: true
+  - Class: rviz_default_plugins/TF
+    Name: Frames
+    Enabled: false
+    Show Axes: true
+    Show Names: true
+    Value: true
+  - Class: rviz_default_plugins/Marker
+    Name: Run mode and calibration status
+    Enabled: true
+    Marker Topic:
+      Value: /visualgrip/status_marker
+      Depth: 1
+      Durability Policy: Transient Local
+      Reliability Policy: Reliable
+    Value: true
+  Enabled: true
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: cad_arm/world
+    Frame Rate: 30
+  Name: root
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Interact
+    Hide Inactive Objects: true
+  - Class: rviz_default_plugins/FocusCamera
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Value: true
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 4.2
+      Enable Stereo Rendering:
+        Stereo Eye Separation: 0.05999999865889549
+        Stereo Focal Distance: 1
+        Swap Stereo Eyes: false
+        Value: false
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0.65
+      Focal Shape Fixed Size: true
+      Focal Shape Size: 0.05000000074505806
+      Invert Z Axis: false
+      Name: Current View
+      Near Clip Distance: 0.009999999776482582
+      Pitch: 0.4
+      Target Frame: <Fixed Frame>
+      Value: Orbit (rviz_default_plugins)
+      Yaw: -1.57079632679
+    Saved: null
+Window Geometry:
+  Displays:
+    collapsed: false
+  Height: 850
+  Hide Left Dock: false
+  Hide Right Dock: false
+  Width: 1200
+  X: 20
+  Y: 20

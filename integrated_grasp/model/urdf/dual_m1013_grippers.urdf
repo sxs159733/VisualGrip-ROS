@@ -1,0 +1,434 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="doosan_m1013_dual">
+  <link name="world" />
+  <joint name="right_world_to_right_arm_base" type="fixed">
+    <origin xyz="0.51750346 0.272 -0.0192046" rpy="0 0 0" />
+    <parent link="world" />
+    <child link="right_base_link" />
+  </joint>
+  <link name="right_base_link">
+    <visual>
+      <origin xyz="0 0 0.0222046" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/base_link.STL" />
+      </geometry>
+      <material name="material_0">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.0222046" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="right_Link1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link1.STL" />
+      </geometry>
+      <material name="material_1">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_J1" type="revolute">
+    <origin xyz="0 0 0.07" rpy="0 0 3.14159265" />
+    <parent link="right_base_link" />
+    <child link="right_Link1" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-6.28318531" upper="6.28318531" effort="1" velocity="2.09439510" />
+  </joint>
+  <link name="right_Link2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link2.STL" />
+      </geometry>
+      <material name="material_2">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_J2" type="revolute">
+    <origin xyz="0 0.0978 0.1017" rpy="1.5708 0 -3.1416" />
+    <parent link="right_Link1" />
+    <child link="right_Link2" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.65806279" upper="1.65806279" effort="1" velocity="2.09439510" />
+  </joint>
+  <link name="right_Link3">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link3.STL" />
+      </geometry>
+      <material name="material_3">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_J3" type="revolute">
+    <origin xyz="0 0.62 0.0137" rpy="3.1416 0 3.1416" />
+    <parent link="right_Link2" />
+    <child link="right_Link3" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-2.35619449" upper="2.35619449" effort="1" velocity="3.14159265" />
+  </joint>
+  <link name="right_Link4">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link4.STL" />
+      </geometry>
+      <material name="material_4">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_J4" type="revolute">
+    <origin xyz="1.0509E-05 0.084457 0.077002" rpy="-1.5708 0 0" />
+    <parent link="right_Link3" />
+    <child link="right_Link4" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-6.28318531" upper="6.28318531" effort="1" velocity="3.92699082" />
+  </joint>
+  <link name="right_Link5">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link5.STL" />
+      </geometry>
+      <material name="material_5">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_J5" type="revolute">
+    <origin xyz="-1.0509E-05 0.076002 0.47454" rpy="0 0 0" />
+    <parent link="right_Link4" />
+    <child link="right_Link5" />
+    <axis xyz="0 1 0" />
+    <limit lower="-2.35619449" upper="2.35619449" effort="1" velocity="3.92699082" />
+  </joint>
+  <link name="right_Link6">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link6.STL" />
+      </geometry>
+      <material name="material_6">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_J6" type="revolute">
+    <origin xyz="0 -0.076 0.065456" rpy="0 0 3.1416" />
+    <parent link="right_Link5" />
+    <child link="right_Link6" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-6.28318531" upper="6.28318531" effort="1" velocity="3.92699082" />
+  </joint>
+  <link name="right_Link7">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link7.STL" />
+      </geometry>
+      <material name="material_7">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_M1" type="prismatic">
+    <origin xyz="-0.0007 0.031 0.33641" rpy="0 0 1.57079633" />
+    <parent link="right_Link6" />
+    <child link="right_Link7" />
+    <axis xyz="-1 0 0" />
+    <limit lower="0" upper="0.005" effort="1" velocity="0.01" />
+  </joint>
+  <link name="right_Link8">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link8.STL" />
+      </geometry>
+      <material name="material_8">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/right/Link8.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="right_M2" type="prismatic">
+    <origin xyz="-0.0007 0.031 0.33641" rpy="0 0 1.57079633" />
+    <parent link="right_Link6" />
+    <child link="right_Link8" />
+    <axis xyz="1 0 0" />
+    <limit lower="0" upper="0.005" effort="1" velocity="0.01" />
+    <mimic joint="right_M1" multiplier="1" offset="0" />
+  </joint>
+  <joint name="left_world_to_left_arm_base" type="fixed">
+    <origin xyz="-0.51752445 0.2719516571214432 -0.01820399999420408" rpy="-1.57079632679 0 0" />
+    <parent link="world" />
+    <child link="left_base_link" />
+  </joint>
+  <link name="left_base_link">
+    <visual>
+      <origin xyz="1.8345 0.5951000000004723 -1.087200257124357" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/base_link.STL" />
+      </geometry>
+      <material name="material_9">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="1.8345 0.5951000000004723 -1.087200257124357" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_Link1">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link1.STL" />
+      </geometry>
+      <material name="material_10">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_J1" type="revolute">
+    <origin xyz="0 -0.06999999999952777 -0.00000025712435723912465" rpy="1.5708 0 0" />
+    <parent link="left_base_link" />
+    <child link="left_Link1" />
+    <axis xyz="0 0 1" />
+    <limit lower="-6.28318531" upper="6.28318531" effort="1" velocity="2.09439510" />
+  </joint>
+  <link name="left_Link2">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link2.STL" />
+      </geometry>
+      <material name="material_11">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_J2" type="revolute">
+    <origin xyz="0 -0.0978 0.1007" rpy="1.5708 0 0" />
+    <parent link="left_Link1" />
+    <child link="left_Link2" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.65806279" upper="1.65806279" effort="1" velocity="2.09439510" />
+  </joint>
+  <link name="left_Link3">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link3.STL" />
+      </geometry>
+      <material name="material_12">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_J3" type="revolute">
+    <origin xyz="0 0.62 0.0127" rpy="0 0 0" />
+    <parent link="left_Link2" />
+    <child link="left_Link3" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-2.35619449" upper="2.35619449" effort="1" velocity="3.14159265" />
+  </joint>
+  <link name="left_Link4">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link4.STL" />
+      </geometry>
+      <material name="material_13">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_J4" type="revolute">
+    <origin xyz="-1.0509E-05 0.084457 -0.076002" rpy="1.5708 0 0" />
+    <parent link="left_Link3" />
+    <child link="left_Link4" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-6.28318531" upper="6.28318531" effort="1" velocity="3.92699082" />
+  </joint>
+  <link name="left_Link5">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link5.STL" />
+      </geometry>
+      <material name="material_14">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_J5" type="revolute">
+    <origin xyz="1.0517E-05 0.076002 -0.47454" rpy="-1.5708 0 0" />
+    <parent link="left_Link4" />
+    <child link="left_Link5" />
+    <axis xyz="0 0 1" />
+    <limit lower="-2.35619449" upper="2.35619449" effort="1" velocity="3.92699082" />
+  </joint>
+  <link name="left_Link6">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link6.STL" />
+      </geometry>
+      <material name="material_15">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_J6" type="revolute">
+    <origin xyz="0 0.0615 -0.076" rpy="1.5708 0 0" />
+    <parent link="left_Link5" />
+    <child link="left_Link6" />
+    <axis xyz="0 0 -1" />
+    <limit lower="-6.28318531" upper="6.28318531" effort="1" velocity="3.92699082" />
+  </joint>
+  <link name="left_Link7">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link7.STL" />
+      </geometry>
+      <material name="material_16">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_M1" type="prismatic">
+    <origin xyz="0.040056 0.027345 -0.329" rpy="-1.5708 0 -0.9718" />
+    <parent link="left_Link6" />
+    <child link="left_Link7" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="0.011" effort="1" velocity="0.01" />
+  </joint>
+  <link name="left_Link8">
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link8.STL" />
+      </geometry>
+      <material name="material_17">
+        <color rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://doosan_m1013_sw_description/meshes/left/Link8.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="left_M2" type="prismatic">
+    <origin xyz="0.040056 0.027345 -0.329" rpy="-1.5708 0 -0.9718" />
+    <parent link="left_Link6" />
+    <child link="left_Link8" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="0.011" effort="1" velocity="0.01" />
+    <mimic joint="left_M1" multiplier="1" offset="0" />
+  </joint>
+</robot>

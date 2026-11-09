@@ -1,0 +1,8 @@
+{
+  "unit": "mm",
+  "parent": "world",
+  "camera_points": [],
+  "parent_points": [],
+  "check_camera_points": [],
+  "check_parent_points": []
+}

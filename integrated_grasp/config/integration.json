@@ -1,0 +1,286 @@
+{
+  "real_enabled": false,
+  "joint_mapping_verified": false,
+  "gripper_io_mapping_verified": false,
+  "telemetry_timeout_s": 1.0,
+  "arms": [
+    {
+      "serial": "YME7J7-M1013",
+      "prefix": "right",
+      "sign": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "offset_deg": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initial_deg": [
+        0,
+        -20,
+        80,
+        0,
+        30,
+        0
+      ],
+      "cad_base_from_controller_base": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0.0222046
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "cad_link6_from_tcp": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "serial": "YME7J6-M1013",
+      "prefix": "left",
+      "sign": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "offset_deg": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "initial_deg": [
+        0,
+        -20,
+        80,
+        0,
+        30,
+        0
+      ],
+      "cad_base_from_controller_base": [
+        [
+          1,
+          0,
+          0,
+          1.8345
+        ],
+        [
+          0,
+          1,
+          0,
+          0.5951000000004723
+        ],
+        [
+          0,
+          0,
+          1,
+          -1.087200257124357
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "cad_link6_from_tcp": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "grippers": [
+    {
+      "io_index": 1,
+      "io_robot": 2,
+      "port": "flange_DO4",
+      "model_prefix": "right",
+      "stroke_m": 0.005,
+      "animation_duration_s": 0.6,
+      "open_position_m": 0.005,
+      "closed_position_m": 0.0,
+      "on_is_open": true
+    },
+    {
+      "io_index": 2,
+      "io_robot": 2,
+      "port": "ctrlbox_DO2",
+      "model_prefix": "left",
+      "stroke_m": 0.011,
+      "animation_duration_s": 0.6,
+      "open_position_m": 0.011,
+      "closed_position_m": 0.0,
+      "on_is_open": true
+    }
+  ],
+  "camera": {
+    "parent": "world",
+    "verified": false,
+    "source": "",
+    "parent_from_camera": [
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "stride": 4
+  },
+  "base_placements": {
+    "right": {
+      "verified": false,
+      "source": "Original CAD layout; base frame rebased 70 mm below Link1; not surveyed",
+      "world_from_base": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.51750346
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.272
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          -0.0192046
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    "left": {
+      "verified": false,
+      "source": "Original CAD layout; base frame rebased 70 mm below Link1; not surveyed",
+      "world_from_base": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.51752445
+        ],
+        [
+          0.0,
+          4.896638650109253e-12,
+          1.0,
+          0.2719516571214432
+        ],
+        [
+          0.0,
+          -1.0,
+          4.896638650109253e-12,
+          -0.01820399999420408
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  }
+}
